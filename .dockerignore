@@ -1,0 +1,9 @@
+.git
+.gitignore
+.idea
+.env
+.env.*
+*.iml
+compose.yaml
+parity
+README.md

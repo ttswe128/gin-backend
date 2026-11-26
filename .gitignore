@@ -23,3 +23,5 @@ coverage.out
 # OS
 .DS_Store
 Thumbs.db
+# Parity harness output
+parity/out/
